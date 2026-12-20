@@ -1,0 +1,10 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "changelog": [
+    "تحديث التطبيق من داخله: يخبرك عند وجود إصدار جديد، ويحمّله ويثبّته دون إرسال ملفات",
+    "شاشة «عن التطبيق» تعرض الإصدار المثبّت، وفيها زر «تحقق من التحديثات»"
+  ],
+  "apkUrl": "https://github.com/ahmedzooz6/quran-karim-releases/releases/download/v1.2/QuranKarim-v1.2.apk",
+  "apkSha256": "1e992359c9533e01a4bb2ae92e0bb801fd60e694b29bba420df67c71a3ee0a7b"
+}
